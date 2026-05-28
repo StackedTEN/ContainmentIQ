@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#0a0e14"/>
+<rect x="0" y="0" width="1600" height="28" rx="0" fill="#fbbf24" opacity="0.06"/>
+<circle cx="24" cy="14" r="4" fill="#fbbf24"/>
+<text x="38" y="19" fill="#fbbf24" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Simulated containment actions only. No production systems are modified.</text>
+<rect x="0" y="28" width="230" height="972" rx="0" fill="#0e141d"/>
+<line x1="230" y1="28" x2="230" y2="1000" stroke="#1e2733" stroke-width="1"/>
+<circle cx="34" cy="70" r="9" fill="#34d3e0"/>
+<text x="54" y="67" fill="#e2e8f0" font-size="15" font-weight="700" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<text x="54" y="85" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Command Lab</text>
+<circle cx="34" cy="129" r="3" fill="#3b4757"/>
+<text x="54" y="133" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Overview</text>
+<circle cx="34" cy="173" r="3" fill="#3b4757"/>
+<text x="54" y="177" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Intake</text>
+<rect x="14" y="200" width="202" height="34" rx="8" fill="#34d3e0" opacity="0.12"/>
+<rect x="14" y="200" width="3" height="34" rx="2" fill="#34d3e0"/>
+<circle cx="34" cy="217" r="3" fill="#34d3e0"/>
+<text x="54" y="221" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Commander</text>
+<circle cx="34" cy="261" r="3" fill="#3b4757"/>
+<text x="54" y="265" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agentic Analysis</text>
+<circle cx="34" cy="305" r="3" fill="#3b4757"/>
+<text x="54" y="309" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Triage</text>
+<circle cx="34" cy="349" r="3" fill="#3b4757"/>
+<text x="54" y="353" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Blast Radius</text>
+<circle cx="34" cy="393" r="3" fill="#3b4757"/>
+<text x="54" y="397" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<circle cx="34" cy="437" r="3" fill="#3b4757"/>
+<text x="54" y="441" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approvals</text>
+<circle cx="34" cy="481" r="3" fill="#3b4757"/>
+<text x="54" y="485" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Brief</text>
+<circle cx="34" cy="525" r="3" fill="#3b4757"/>
+<text x="54" y="529" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Ledger</text>
+<rect x="230" y="28" width="1370" height="56" rx="0" fill="#111722" opacity="0.5"/>
+<line x1="230" y1="84" x2="1600" y2="84" stroke="#1e2733" stroke-width="1"/>
+<text x="256" y="61" fill="#64748b" font-size="13" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">INC-2041</text>
+<text x="340" y="61" fill="#e2e8f0" font-size="14" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Finance endpoint compromise</text>
+<rect x="1240" y="45" width="73.6" height="22" rx="11" fill="#f87171" opacity="0.14"/><circle cx="1251" cy="56" r="3" fill="#f87171"/><text x="1260" y="60" fill="#f87171" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">CRITICAL</text>
+<rect x="1350" y="45" width="150" height="22" rx="6" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1360" y="60" fill="#64748b" font-size="11" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Payroll run in</text>
+<text x="1450" y="60" fill="#fbbf24" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">05:58:12</text>
+<rect x="1510" y="45" width="70" height="22" rx="6" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1530" y="60" fill="#64748b" font-size="11" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Reset</text>
+<text x="270" y="138" fill="#34d3e0" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start" letter-spacing="2">STEP 2 · COMMAND</text>
+<text x="270" y="170" fill="#f8fafc" font-size="28" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Incident Commander</text>
+<rect x="270.0" y="200" width="309.0" height="88" rx="12" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="288.0" y="230" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Blast radius</text>
+<text x="288.0" y="264" fill="#34d3e0" font-size="26" font-weight="700" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">78</text>
+<rect x="597.0" y="200" width="309.0" height="88" rx="12" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="615.0" y="230" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agents</text>
+<text x="615.0" y="264" fill="#34d3e0" font-size="26" font-weight="700" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">8 / 8</text>
+<rect x="924.0" y="200" width="309.0" height="88" rx="12" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="942.0" y="230" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Decisions</text>
+<text x="942.0" y="264" fill="#e2e8f0" font-size="26" font-weight="700" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">2</text>
+<rect x="1251.0" y="200" width="309.0" height="88" rx="12" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1269.0" y="230" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Payroll run</text>
+<text x="1269.0" y="264" fill="#fbbf24" font-size="26" font-weight="700" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">05:58</text>
+<rect x="270" y="312" width="799.8" height="300" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="290" y="342" fill="#e2e8f0" font-size="14" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Recommended containment · agent-proposed</text>
+<line x1="270" y1="358" x2="1069.8" y2="358" stroke="#1e2733" stroke-width="1"/>
+<rect x="919.8" y="320" width="102.4" height="22" rx="11" fill="#34d3e0" opacity="0.14"/><circle cx="930.8" cy="331" r="3" fill="#34d3e0"/><text x="939.8" y="335" fill="#34d3e0" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">TARGETED · B</text>
+<rect x="290" y="380" width="579" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="290" y="400" width="579" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="290" y="420" width="347" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<text x="290" y="470" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Confidence</text>
+<rect x="440" y="459" width="589" height="8" rx="4" fill="#2a3645"/>
+<rect x="440" y="459" width="494" height="8" rx="4" fill="#34d3e0"/>
+<text x="1037" y="470" fill="#34d3e0" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">84</text>
+<text x="290" y="504" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Risk of delay</text>
+<rect x="440" y="493" width="589" height="8" rx="4" fill="#2a3645"/>
+<rect x="440" y="493" width="418" height="8" rx="4" fill="#fbbf24"/>
+<text x="1037" y="504" fill="#fbbf24" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">71</text>
+<text x="290" y="538" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Composite fit</text>
+<rect x="440" y="527" width="589" height="8" rx="4" fill="#2a3645"/>
+<rect x="440" y="527" width="471" height="8" rx="4" fill="#34d399"/>
+<text x="1037" y="538" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">80</text>
+<rect x="290" y="560" width="200" height="38" rx="9" fill="#34d3e0" opacity="0.18"/>
+<text x="390" y="584" fill="#34d3e0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="middle">Route for approval</text>
+<rect x="1093.8" y="312" width="466.20000000000005" height="300" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1113.8" y="342" fill="#e2e8f0" font-size="14" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agentic analysis</text>
+<line x1="1093.8" y1="358" x2="1560.0" y2="358" stroke="#1e2733" stroke-width="1"/>
+<circle cx="1115.8" cy="368" r="4" fill="#34d399"/>
+<text x="1131.8" y="372" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Triage</text>
+<text x="1540.0" y="372" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">ok</text>
+<circle cx="1115.8" cy="396" r="4" fill="#34d399"/>
+<text x="1131.8" y="400" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Blast Radius</text>
+<text x="1540.0" y="400" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">ok</text>
+<circle cx="1115.8" cy="424" r="4" fill="#34d399"/>
+<text x="1131.8" y="428" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Evidence</text>
+<text x="1540.0" y="428" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">ok</text>
+<circle cx="1115.8" cy="452" r="4" fill="#34d399"/>
+<text x="1131.8" y="456" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<text x="1540.0" y="456" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">ok</text>
+<circle cx="1115.8" cy="480" r="4" fill="#34d399"/>
+<text x="1131.8" y="484" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Business Impact</text>
+<text x="1540.0" y="484" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">ok</text>
+<circle cx="1115.8" cy="508" r="4" fill="#34d399"/>
+<text x="1131.8" y="512" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Authority</text>
+<text x="1540.0" y="512" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">ok</text>
+<circle cx="1115.8" cy="536" r="4" fill="#34d399"/>
+<text x="1131.8" y="540" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Briefing</text>
+<text x="1540.0" y="540" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">ok</text>
+<circle cx="1115.8" cy="564" r="4" fill="#34d399"/>
+<text x="1131.8" y="568" fill="#64748b" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Guardrail</text>
+<text x="1540.0" y="568" fill="#34d399" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="end">ok</text>
+<text x="915.0" y="970" fill="#3b4757" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="1">Containment Command Lab  ·  screenshot placeholder  ·  commander</text>
+</svg>

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#0a0e14"/>
+<rect x="0" y="0" width="1600" height="28" rx="0" fill="#fbbf24" opacity="0.06"/>
+<circle cx="24" cy="14" r="4" fill="#fbbf24"/>
+<text x="38" y="19" fill="#fbbf24" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Simulated containment actions only. No production systems are modified.</text>
+<rect x="0" y="28" width="230" height="972" rx="0" fill="#0e141d"/>
+<line x1="230" y1="28" x2="230" y2="1000" stroke="#1e2733" stroke-width="1"/>
+<circle cx="34" cy="70" r="9" fill="#34d3e0"/>
+<text x="54" y="67" fill="#e2e8f0" font-size="15" font-weight="700" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<text x="54" y="85" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Command Lab</text>
+<rect x="14" y="112" width="202" height="34" rx="8" fill="#34d3e0" opacity="0.12"/>
+<rect x="14" y="112" width="3" height="34" rx="2" fill="#34d3e0"/>
+<circle cx="34" cy="129" r="3" fill="#34d3e0"/>
+<text x="54" y="133" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Overview</text>
+<circle cx="34" cy="173" r="3" fill="#3b4757"/>
+<text x="54" y="177" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Intake</text>
+<circle cx="34" cy="217" r="3" fill="#3b4757"/>
+<text x="54" y="221" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Commander</text>
+<circle cx="34" cy="261" r="3" fill="#3b4757"/>
+<text x="54" y="265" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agentic Analysis</text>
+<circle cx="34" cy="305" r="3" fill="#3b4757"/>
+<text x="54" y="309" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Triage</text>
+<circle cx="34" cy="349" r="3" fill="#3b4757"/>
+<text x="54" y="353" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Blast Radius</text>
+<circle cx="34" cy="393" r="3" fill="#3b4757"/>
+<text x="54" y="397" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<circle cx="34" cy="437" r="3" fill="#3b4757"/>
+<text x="54" y="441" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approvals</text>
+<circle cx="34" cy="481" r="3" fill="#3b4757"/>
+<text x="54" y="485" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Brief</text>
+<circle cx="34" cy="525" r="3" fill="#3b4757"/>
+<text x="54" y="529" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Ledger</text>
+<rect x="270" y="120" width="1290" height="300" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="270" y="120" width="1290" height="300" rx="14" fill="#34d3e0" opacity="0.04"/>
+<rect x="306" y="160" width="360" height="26" rx="13" fill="#34d3e0" opacity="0.12"/>
+<text x="322" y="178" fill="#34d3e0" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment Command Lab · public demonstration</text>
+<text x="304" y="240" fill="#f8fafc" font-size="40" font-weight="700" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Machine-speed containment reasoning.</text>
+<text x="304" y="288" fill="#34d3e0" font-size="40" font-weight="700" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Human-approved action.</text>
+<rect x="306" y="325" width="760" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="306" y="347" width="456" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="306" y="370" width="170" height="40" rx="10" fill="#34d3e0"/>
+<text x="391" y="395" fill="#06141a" font-size="14" font-weight="700" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="middle">Launch the demo</text>
+<rect x="490" y="370" width="150" height="40" rx="10" fill="#111722" stroke="#2a3645" stroke-width="1"/>
+<text x="565" y="395" fill="#e2e8f0" font-size="14" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="middle">See the agents</text>
+<text x="270" y="470" fill="#34d3e0" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start" letter-spacing="2">CHOOSE A SCENARIO</text>
+<rect x="270.0" y="490" width="416.6666666666667" height="132" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="288.0" y="508" width="36" height="36" rx="9" fill="#34d3e0" opacity="0.12"/>
+<circle cx="306.0" cy="526" r="7" fill="#34d3e0"/>
+<rect x="576.6666666666667" y="512" width="73.6" height="22" rx="11" fill="#f87171" opacity="0.14"/><circle cx="587.6666666666667" cy="523" r="3" fill="#f87171"/><text x="596.6666666666667" y="527" fill="#f87171" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">CRITICAL</text>
+<text x="288.0" y="570" fill="#e2e8f0" font-size="14" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Finance endpoint compromise</text>
+<rect x="288.0" y="588" width="380" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="288.0" y="602" width="228" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="706.6666666666667" y="490" width="416.6666666666667" height="132" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="724.6666666666667" y="508" width="36" height="36" rx="9" fill="#34d3e0" opacity="0.12"/>
+<circle cx="742.6666666666667" cy="526" r="7" fill="#34d3e0"/>
+<rect x="1013.3333333333335" y="512" width="44.8" height="22" rx="11" fill="#fb923c" opacity="0.14"/><circle cx="1024.3333333333335" cy="523" r="3" fill="#fb923c"/><text x="1033.3333333333335" y="527" fill="#fb923c" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">HIGH</text>
+<text x="724.6666666666667" y="570" fill="#e2e8f0" font-size="14" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Cloud identity compromise</text>
+<rect x="724.6666666666667" y="588" width="380" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="724.6666666666667" y="602" width="228" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="1143.3333333333335" y="490" width="416.6666666666667" height="132" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="1161.3333333333335" y="508" width="36" height="36" rx="9" fill="#34d3e0" opacity="0.12"/>
+<circle cx="1179.3333333333335" cy="526" r="7" fill="#34d3e0"/>
+<rect x="1450.0000000000002" y="512" width="73.6" height="22" rx="11" fill="#f87171" opacity="0.14"/><circle cx="1461.0000000000002" cy="523" r="3" fill="#f87171"/><text x="1470.0000000000002" y="527" fill="#f87171" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">CRITICAL</text>
+<text x="1161.3333333333335" y="570" fill="#e2e8f0" font-size="14" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Ransomware on file share</text>
+<rect x="1161.3333333333335" y="588" width="380" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="1161.3333333333335" y="602" width="228" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="270.0" y="640" width="416.6666666666667" height="132" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="288.0" y="658" width="36" height="36" rx="9" fill="#34d3e0" opacity="0.12"/>
+<circle cx="306.0" cy="676" r="7" fill="#34d3e0"/>
+<rect x="576.6666666666667" y="662" width="59.2" height="22" rx="11" fill="#fbbf24" opacity="0.14"/><circle cx="587.6666666666667" cy="673" r="3" fill="#fbbf24"/><text x="596.6666666666667" y="677" fill="#fbbf24" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">MEDIUM</text>
+<text x="288.0" y="720" fill="#e2e8f0" font-size="14" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Suspicious OAuth app</text>
+<rect x="288.0" y="738" width="380" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="288.0" y="752" width="228" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="706.6666666666667" y="640" width="416.6666666666667" height="132" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="724.6666666666667" y="658" width="36" height="36" rx="9" fill="#34d3e0" opacity="0.12"/>
+<circle cx="742.6666666666667" cy="676" r="7" fill="#34d3e0"/>
+<rect x="1013.3333333333335" y="662" width="44.8" height="22" rx="11" fill="#fb923c" opacity="0.14"/><circle cx="1024.3333333333335" cy="673" r="3" fill="#fb923c"/><text x="1033.3333333333335" y="677" fill="#fb923c" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">HIGH</text>
+<text x="724.6666666666667" y="720" fill="#e2e8f0" font-size="14" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Executive mailbox compromise</text>
+<rect x="724.6666666666667" y="738" width="380" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="724.6666666666667" y="752" width="228" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<text x="915.0" y="970" fill="#3b4757" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="1">Containment Command Lab  ·  screenshot placeholder  ·  landing</text>
+</svg>

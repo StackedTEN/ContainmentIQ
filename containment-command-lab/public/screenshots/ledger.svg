@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#0a0e14"/>
+<rect x="0" y="0" width="1600" height="28" rx="0" fill="#fbbf24" opacity="0.06"/>
+<circle cx="24" cy="14" r="4" fill="#fbbf24"/>
+<text x="38" y="19" fill="#fbbf24" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Simulated containment actions only. No production systems are modified.</text>
+<rect x="0" y="28" width="230" height="972" rx="0" fill="#0e141d"/>
+<line x1="230" y1="28" x2="230" y2="1000" stroke="#1e2733" stroke-width="1"/>
+<circle cx="34" cy="70" r="9" fill="#34d3e0"/>
+<text x="54" y="67" fill="#e2e8f0" font-size="15" font-weight="700" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<text x="54" y="85" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Command Lab</text>
+<circle cx="34" cy="129" r="3" fill="#3b4757"/>
+<text x="54" y="133" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Overview</text>
+<circle cx="34" cy="173" r="3" fill="#3b4757"/>
+<text x="54" y="177" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Intake</text>
+<circle cx="34" cy="217" r="3" fill="#3b4757"/>
+<text x="54" y="221" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Commander</text>
+<circle cx="34" cy="261" r="3" fill="#3b4757"/>
+<text x="54" y="265" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agentic Analysis</text>
+<circle cx="34" cy="305" r="3" fill="#3b4757"/>
+<text x="54" y="309" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Triage</text>
+<circle cx="34" cy="349" r="3" fill="#3b4757"/>
+<text x="54" y="353" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Blast Radius</text>
+<circle cx="34" cy="393" r="3" fill="#3b4757"/>
+<text x="54" y="397" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<circle cx="34" cy="437" r="3" fill="#3b4757"/>
+<text x="54" y="441" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approvals</text>
+<circle cx="34" cy="481" r="3" fill="#3b4757"/>
+<text x="54" y="485" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Brief</text>
+<rect x="14" y="508" width="202" height="34" rx="8" fill="#34d3e0" opacity="0.12"/>
+<rect x="14" y="508" width="3" height="34" rx="2" fill="#34d3e0"/>
+<circle cx="34" cy="525" r="3" fill="#34d3e0"/>
+<text x="54" y="529" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Ledger</text>
+<rect x="230" y="28" width="1370" height="56" rx="0" fill="#111722" opacity="0.5"/>
+<line x1="230" y1="84" x2="1600" y2="84" stroke="#1e2733" stroke-width="1"/>
+<text x="256" y="61" fill="#64748b" font-size="13" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">INC-2041</text>
+<text x="340" y="61" fill="#e2e8f0" font-size="14" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Finance endpoint compromise</text>
+<rect x="1240" y="45" width="73.6" height="22" rx="11" fill="#f87171" opacity="0.14"/><circle cx="1251" cy="56" r="3" fill="#f87171"/><text x="1260" y="60" fill="#f87171" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">CRITICAL</text>
+<rect x="1350" y="45" width="150" height="22" rx="6" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1360" y="60" fill="#64748b" font-size="11" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Payroll run in</text>
+<text x="1450" y="60" fill="#fbbf24" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">05:58:12</text>
+<rect x="1510" y="45" width="70" height="22" rx="6" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1530" y="60" fill="#64748b" font-size="11" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Reset</text>
+<text x="270" y="138" fill="#34d3e0" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start" letter-spacing="2">STEP 8 · AUDIT</text>
+<text x="270" y="170" fill="#f8fafc" font-size="28" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment Ledger</text>
+<rect x="270.0" y="200" width="309.0" height="88" rx="12" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="288.0" y="230" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Ledger entries</text>
+<text x="288.0" y="264" fill="#e2e8f0" font-size="26" font-weight="700" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">12</text>
+<rect x="597.0" y="200" width="309.0" height="88" rx="12" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="615.0" y="230" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Decisions tracked</text>
+<text x="615.0" y="264" fill="#e2e8f0" font-size="26" font-weight="700" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">2</text>
+<rect x="924.0" y="200" width="309.0" height="88" rx="12" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="942.0" y="230" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approval events</text>
+<text x="942.0" y="264" fill="#34d399" font-size="26" font-weight="700" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">4</text>
+<rect x="1251.0" y="200" width="309.0" height="88" rx="12" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1269.0" y="230" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Simulated exec</text>
+<text x="1269.0" y="264" fill="#34d3e0" font-size="26" font-weight="700" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">1</text>
+<rect x="270" y="312" width="1290" height="470" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="294" y="348" fill="#64748b" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="1">SEQ</text>
+<text x="360" y="348" fill="#64748b" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="1">TIMESTAMP</text>
+<text x="550" y="348" fill="#64748b" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="1">ACTOR</text>
+<text x="790" y="348" fill="#64748b" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="1">ACTION</text>
+<text x="1090" y="348" fill="#64748b" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="1">STATUS</text>
+<text x="1330" y="348" fill="#64748b" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start" letter-spacing="1">HASH</text>
+<line x1="270" y1="362" x2="1560" y2="362" stroke="#1e2733" stroke-width="1"/>
+<rect x="278" y="370" width="1274" height="32" rx="6" fill="#1e2733" opacity="0.35"/>
+<text x="294" y="392" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">01</text>
+<text x="360" y="392" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:49:22</text>
+<text x="550" y="392" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">system</text>
+<text x="790" y="392" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Incident opened</text>
+<text x="1330" y="392" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">01a9f…0c2</text>
+<text x="294" y="429" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">02</text>
+<text x="360" y="429" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:50:10</text>
+<text x="550" y="429" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">lab.operator</text>
+<text x="790" y="429" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment drafted</text>
+<rect x="1090" y="413" width="66.4" height="22" rx="11" fill="#64748b" opacity="0.14"/><circle cx="1101" cy="424" r="3" fill="#64748b"/><text x="1110" y="428" fill="#64748b" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Drafted</text>
+<text x="1330" y="429" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">02a9f…1c2</text>
+<rect x="278" y="444" width="1274" height="32" rx="6" fill="#1e2733" opacity="0.35"/>
+<text x="294" y="466" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">03</text>
+<text x="360" y="466" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:50:41</text>
+<text x="550" y="466" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">agent.orchestrator</text>
+<text x="790" y="466" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agentic analysis completed</text>
+<text x="1330" y="466" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">03a9f…2c2</text>
+<text x="294" y="503" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">04</text>
+<text x="360" y="503" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:51:02</text>
+<text x="550" y="503" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">IR Lead</text>
+<text x="790" y="503" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approval granted</text>
+<rect x="1090" y="487" width="73.6" height="22" rx="11" fill="#34d399" opacity="0.14"/><circle cx="1101" cy="498" r="3" fill="#34d399"/><text x="1110" y="502" fill="#34d399" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approved</text>
+<text x="1330" y="503" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">04a9f…3c2</text>
+<rect x="278" y="518" width="1274" height="32" rx="6" fill="#1e2733" opacity="0.35"/>
+<text x="294" y="540" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">05</text>
+<text x="360" y="540" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:51:20</text>
+<text x="550" y="540" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">Incident Commander</text>
+<text x="790" y="540" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approval granted</text>
+<rect x="1090" y="524" width="73.6" height="22" rx="11" fill="#34d399" opacity="0.14"/><circle cx="1101" cy="535" r="3" fill="#34d399"/><text x="1110" y="539" fill="#34d399" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approved</text>
+<text x="1330" y="540" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">05a9f…4c2</text>
+<text x="294" y="577" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">06</text>
+<text x="360" y="577" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:51:55</text>
+<text x="550" y="577" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">Business Owner</text>
+<text x="790" y="577" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approval granted</text>
+<rect x="1090" y="561" width="73.6" height="22" rx="11" fill="#34d399" opacity="0.14"/><circle cx="1101" cy="572" r="3" fill="#34d399"/><text x="1110" y="576" fill="#34d399" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approved</text>
+<text x="1330" y="577" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">06a9f…5c2</text>
+<rect x="278" y="592" width="1274" height="32" rx="6" fill="#1e2733" opacity="0.35"/>
+<text x="294" y="614" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">07</text>
+<text x="360" y="614" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:52:30</text>
+<text x="550" y="614" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">lab.operator</text>
+<text x="790" y="614" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Simulated execution started</text>
+<rect x="1090" y="598" width="102.4" height="22" rx="11" fill="#34d3e0" opacity="0.14"/><circle cx="1101" cy="609" r="3" fill="#34d3e0"/><text x="1110" y="613" fill="#34d3e0" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Sim Executed</text>
+<text x="1330" y="614" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">07a9f…6c2</text>
+<text x="294" y="651" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">08</text>
+<text x="360" y="651" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:52:31</text>
+<text x="550" y="651" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">containment.engine</text>
+<text x="790" y="651" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Simulated step</text>
+<text x="1330" y="651" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">08a9f…7c2</text>
+<rect x="278" y="666" width="1274" height="32" rx="6" fill="#1e2733" opacity="0.35"/>
+<text x="294" y="688" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">09</text>
+<text x="360" y="688" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:52:31</text>
+<text x="550" y="688" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">containment.engine</text>
+<text x="790" y="688" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Simulated step</text>
+<text x="1330" y="688" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">09a9f…8c2</text>
+<text x="294" y="725" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">10</text>
+<text x="360" y="725" fill="#64748b" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">14:53:14</text>
+<text x="550" y="725" fill="#e2e8f0" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">lab.operator</text>
+<text x="790" y="725" fill="#e2e8f0" font-size="12" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Rollback (simulated)</text>
+<rect x="1090" y="709" width="95.2" height="22" rx="11" fill="#fbbf24" opacity="0.14"/><circle cx="1101" cy="720" r="3" fill="#fbbf24"/><text x="1110" y="724" fill="#fbbf24" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Rolled Back</text>
+<text x="1330" y="725" fill="#3b4757" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">10a9f…9c2</text>
+<text x="915.0" y="970" fill="#3b4757" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="1">Containment Command Lab  ·  screenshot placeholder  ·  ledger</text>
+</svg>

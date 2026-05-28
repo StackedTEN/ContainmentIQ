@@ -1,0 +1,29 @@
+Containment Command Lab — Source-Available Demonstration License
+Copyright (c) RedCon1 Response. All rights reserved.
+
+This software and its source are made available for the limited purposes of
+REVIEW, EVALUATION, EDUCATION, and DEMONSTRATION only.
+
+You MAY:
+  - View, read, and study the source code.
+  - Clone and run the project locally for personal evaluation and learning.
+  - Reference the techniques and architecture, with attribution.
+
+You MAY NOT, without prior written permission from RedCon1 Response:
+  - Use the software, in whole or in part, in production or for any
+    commercial purpose.
+  - Redistribute, sublicense, sell, or offer it (modified or unmodified)
+    as a product or service.
+  - Represent it as anything other than a demonstration lab.
+
+"RecoverIQ Containment Command", the proprietary product direction referenced
+in this repository, is NOT covered by this grant and remains fully proprietary.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES, OR OTHER
+LIABILITY ARISING FROM, OUT OF, OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+This is a demonstration project. It performs only simulated actions against
+mock data and must never be relied upon for real incident response.

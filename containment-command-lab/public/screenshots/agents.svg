@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" width="1600" height="1000" role="img">
+<rect x="0" y="0" width="1600" height="1000" rx="0" fill="#0a0e14"/>
+<rect x="0" y="0" width="1600" height="28" rx="0" fill="#fbbf24" opacity="0.06"/>
+<circle cx="24" cy="14" r="4" fill="#fbbf24"/>
+<text x="38" y="19" fill="#fbbf24" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Simulated containment actions only. No production systems are modified.</text>
+<rect x="0" y="28" width="230" height="972" rx="0" fill="#0e141d"/>
+<line x1="230" y1="28" x2="230" y2="1000" stroke="#1e2733" stroke-width="1"/>
+<circle cx="34" cy="70" r="9" fill="#34d3e0"/>
+<text x="54" y="67" fill="#e2e8f0" font-size="15" font-weight="700" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<text x="54" y="85" fill="#64748b" font-size="12" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Command Lab</text>
+<circle cx="34" cy="129" r="3" fill="#3b4757"/>
+<text x="54" y="133" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Overview</text>
+<circle cx="34" cy="173" r="3" fill="#3b4757"/>
+<text x="54" y="177" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Intake</text>
+<circle cx="34" cy="217" r="3" fill="#3b4757"/>
+<text x="54" y="221" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Commander</text>
+<rect x="14" y="244" width="202" height="34" rx="8" fill="#34d3e0" opacity="0.12"/>
+<rect x="14" y="244" width="3" height="34" rx="2" fill="#34d3e0"/>
+<circle cx="34" cy="261" r="3" fill="#34d3e0"/>
+<text x="54" y="265" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agentic Analysis</text>
+<circle cx="34" cy="305" r="3" fill="#3b4757"/>
+<text x="54" y="309" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Triage</text>
+<circle cx="34" cy="349" r="3" fill="#3b4757"/>
+<text x="54" y="353" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Blast Radius</text>
+<circle cx="34" cy="393" r="3" fill="#3b4757"/>
+<text x="54" y="397" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment</text>
+<circle cx="34" cy="437" r="3" fill="#3b4757"/>
+<text x="54" y="441" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Approvals</text>
+<circle cx="34" cy="481" r="3" fill="#3b4757"/>
+<text x="54" y="485" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Brief</text>
+<circle cx="34" cy="525" r="3" fill="#3b4757"/>
+<text x="54" y="529" fill="#64748b" font-size="13" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Ledger</text>
+<rect x="230" y="28" width="1370" height="56" rx="0" fill="#111722" opacity="0.5"/>
+<line x1="230" y1="84" x2="1600" y2="84" stroke="#1e2733" stroke-width="1"/>
+<text x="256" y="61" fill="#64748b" font-size="13" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">INC-2041</text>
+<text x="340" y="61" fill="#e2e8f0" font-size="14" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Finance endpoint compromise</text>
+<rect x="1240" y="45" width="73.6" height="22" rx="11" fill="#f87171" opacity="0.14"/><circle cx="1251" cy="56" r="3" fill="#f87171"/><text x="1260" y="60" fill="#f87171" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">CRITICAL</text>
+<rect x="1350" y="45" width="150" height="22" rx="6" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1360" y="60" fill="#64748b" font-size="11" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Payroll run in</text>
+<text x="1450" y="60" fill="#fbbf24" font-size="11" font-weight="600" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">05:58:12</text>
+<rect x="1510" y="45" width="70" height="22" rx="6" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<text x="1530" y="60" fill="#64748b" font-size="11" font-weight="400" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Reset</text>
+<text x="270" y="138" fill="#34d3e0" font-size="12" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start" letter-spacing="2">ADVISORY · 8 AGENTS</text>
+<text x="270" y="170" fill="#f8fafc" font-size="28" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agentic Analysis</text>
+<rect x="270" y="200" width="1290" height="44" rx="10" fill="#34d3e0" opacity="0.06"/>
+<circle cx="292" cy="222" r="4" fill="#34d3e0"/>
+<text x="308" y="227" fill="#34d3e0" font-size="13" font-weight="500" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Agents advise · humans approve · the ledger attests. Nothing executes here.</text>
+<rect x="270.0" y="270" width="309.0" height="200" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="288.0" y="288" width="34" height="34" rx="9" fill="#34d399" opacity="0.14"/>
+<circle cx="305.0" cy="305" r="6" fill="#34d399"/>
+<text x="288.0" y="350" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Triage Agent</text>
+<text x="288.0" y="370" fill="#64748b" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">fact / assumption / unknown</text>
+<rect x="288.0" y="394" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="288.0" y="410" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="288.0" y="426" width="163" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="288.0" y="438" width="138.4" height="22" rx="11" fill="#34d399" opacity="0.14"/><circle cx="299.0" cy="449" r="3" fill="#34d399"/><text x="308.0" y="453" fill="#34d399" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">requires approval</text>
+<rect x="597.0" y="270" width="309.0" height="200" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="615.0" y="288" width="34" height="34" rx="9" fill="#34d3e0" opacity="0.14"/>
+<circle cx="632.0" cy="305" r="6" fill="#34d3e0"/>
+<text x="615.0" y="350" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Blast Radius Agent</text>
+<text x="615.0" y="370" fill="#64748b" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">graph + exposure scoring</text>
+<rect x="615.0" y="394" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="615.0" y="410" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="615.0" y="426" width="163" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="615.0" y="438" width="138.4" height="22" rx="11" fill="#34d3e0" opacity="0.14"/><circle cx="626.0" cy="449" r="3" fill="#34d3e0"/><text x="635.0" y="453" fill="#34d3e0" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">requires approval</text>
+<rect x="924.0" y="270" width="309.0" height="200" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="942.0" y="288" width="34" height="34" rx="9" fill="#34d3e0" opacity="0.14"/>
+<circle cx="959.0" cy="305" r="6" fill="#34d3e0"/>
+<text x="942.0" y="350" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Evidence Agent</text>
+<text x="942.0" y="370" fill="#64748b" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">preserve-before-contain</text>
+<rect x="942.0" y="394" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="942.0" y="410" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="942.0" y="426" width="163" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="942.0" y="438" width="138.4" height="22" rx="11" fill="#34d3e0" opacity="0.14"/><circle cx="953.0" cy="449" r="3" fill="#34d3e0"/><text x="962.0" y="453" fill="#34d3e0" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">requires approval</text>
+<rect x="1251.0" y="270" width="309.0" height="200" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="1269.0" y="288" width="34" height="34" rx="9" fill="#fbbf24" opacity="0.14"/>
+<circle cx="1286.0" cy="305" r="6" fill="#fbbf24"/>
+<text x="1269.0" y="350" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Containment Agent</text>
+<text x="1269.0" y="370" fill="#64748b" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">proposes strategy</text>
+<rect x="1269.0" y="394" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="1269.0" y="410" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="1269.0" y="426" width="163" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="1269.0" y="438" width="138.4" height="22" rx="11" fill="#fbbf24" opacity="0.14"/><circle cx="1280.0" cy="449" r="3" fill="#fbbf24"/><text x="1289.0" y="453" fill="#fbbf24" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">requires approval</text>
+<rect x="270.0" y="490" width="309.0" height="200" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="288.0" y="508" width="34" height="34" rx="9" fill="#fb923c" opacity="0.14"/>
+<circle cx="305.0" cy="525" r="6" fill="#fb923c"/>
+<text x="288.0" y="570" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Business Impact Agent</text>
+<text x="288.0" y="590" fill="#64748b" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">owns the trade-off</text>
+<rect x="288.0" y="614" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="288.0" y="630" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="288.0" y="646" width="163" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="288.0" y="658" width="138.4" height="22" rx="11" fill="#fb923c" opacity="0.14"/><circle cx="299.0" cy="669" r="3" fill="#fb923c"/><text x="308.0" y="673" fill="#fb923c" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">requires approval</text>
+<rect x="597.0" y="490" width="309.0" height="200" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="615.0" y="508" width="34" height="34" rx="9" fill="#34d3e0" opacity="0.14"/>
+<circle cx="632.0" cy="525" r="6" fill="#34d3e0"/>
+<text x="615.0" y="570" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Decision Authority Agent</text>
+<text x="615.0" y="590" fill="#64748b" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">maps approval chain</text>
+<rect x="615.0" y="614" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="615.0" y="630" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="615.0" y="646" width="163" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="615.0" y="658" width="138.4" height="22" rx="11" fill="#34d3e0" opacity="0.14"/><circle cx="626.0" cy="669" r="3" fill="#34d3e0"/><text x="635.0" y="673" fill="#34d3e0" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">requires approval</text>
+<rect x="924.0" y="490" width="309.0" height="200" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="942.0" y="508" width="34" height="34" rx="9" fill="#34d3e0" opacity="0.14"/>
+<circle cx="959.0" cy="525" r="6" fill="#34d3e0"/>
+<text x="942.0" y="570" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Briefing Agent</text>
+<text x="942.0" y="590" fill="#64748b" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">leadership summary</text>
+<rect x="942.0" y="614" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="942.0" y="630" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="942.0" y="646" width="163" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="942.0" y="658" width="138.4" height="22" rx="11" fill="#34d3e0" opacity="0.14"/><circle cx="953.0" cy="669" r="3" fill="#34d3e0"/><text x="962.0" y="673" fill="#34d3e0" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">requires approval</text>
+<rect x="1251.0" y="490" width="309.0" height="200" rx="14" fill="#111722" stroke="#1e2733" stroke-width="1"/>
+<rect x="1269.0" y="508" width="34" height="34" rx="9" fill="#f87171" opacity="0.14"/>
+<circle cx="1286.0" cy="525" r="6" fill="#f87171"/>
+<text x="1269.0" y="570" fill="#e2e8f0" font-size="13" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">Execution Guardrail</text>
+<text x="1269.0" y="590" fill="#64748b" font-size="11" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="start">blocks until approved</text>
+<rect x="1269.0" y="614" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="1269.0" y="630" width="273" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="1269.0" y="646" width="163" height="9" rx="4" fill="#2a3645" opacity="0.7"/>
+<rect x="1269.0" y="658" width="138.4" height="22" rx="11" fill="#f87171" opacity="0.14"/><circle cx="1280.0" cy="669" r="3" fill="#f87171"/><text x="1289.0" y="673" fill="#f87171" font-size="11" font-weight="600" font-family="Sora, 'Segoe UI', system-ui, sans-serif" text-anchor="start">requires approval</text>
+<text x="915.0" y="970" fill="#3b4757" font-size="12" font-weight="400" font-family="'IBM Plex Mono', ui-monospace, monospace" text-anchor="middle" letter-spacing="1">Containment Command Lab  ·  screenshot placeholder  ·  agents</text>
+</svg>

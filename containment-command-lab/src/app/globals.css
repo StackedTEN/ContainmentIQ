@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --font-display: "Sora", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "IBM Plex Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+}
+
+html {
+  color-scheme: dark;
+}
+
+body {
+  @apply bg-ink-950 text-slate-200 antialiased;
+  background-image: var(--tw-bg-radial, none);
+  font-feature-settings: "cv02", "cv03", "ss01";
+}
+
+/* Command-center atmospheric base */
+.cmd-canvas {
+  background-color: #070a0f;
+  background-image:
+    radial-gradient(1100px 540px at 82% -12%, rgba(22, 182, 196, 0.1), transparent 60%),
+    radial-gradient(900px 500px at -5% 110%, rgba(56, 189, 248, 0.06), transparent 55%);
+}
+
+.hairline {
+  @apply border border-line;
+}
+
+/* Subtle telemetry grid used behind hero / map */
+.bg-telemetry {
+  background-size: 36px 36px;
+  background-image:
+    linear-gradient(rgba(148, 163, 184, 0.045) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(148, 163, 184, 0.045) 1px, transparent 1px);
+}
+
+/* Thin custom scrollbar for panels */
+.scroll-thin::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+.scroll-thin::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.18);
+  border-radius: 9999px;
+}
+.scroll-thin::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+/* React Flow theming overrides */
+.react-flow__attribution {
+  display: none;
+}
+.react-flow__edge-path {
+  stroke: rgba(148, 163, 184, 0.45);
+}
+.react-flow__controls {
+  border: 1px solid rgba(148, 163, 184, 0.15);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: none;
+}
+.react-flow__controls-button {
+  background: #10151e;
+  border-bottom: 1px solid rgba(148, 163, 184, 0.12);
+  color: #cbd5e1;
+}
+.react-flow__controls-button:hover {
+  background: #1a2230;
+}
+.react-flow__controls-button svg {
+  fill: #cbd5e1;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
